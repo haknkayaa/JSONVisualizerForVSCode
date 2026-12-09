@@ -36,6 +36,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.3] - 2026-12-09
+
+### Documentation
+- Added a step-by-step example for inspecting escaped GraphQL request bodies with the existing Parse JSON value action.
+
 ## [1.1.2] - 2026-03-31
 
 ### Changed

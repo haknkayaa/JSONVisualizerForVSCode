@@ -22,6 +22,14 @@ JSON Visualizer helps you inspect nested payloads faster, expand escaped JSON st
 
 You can also open the preview from the Command Palette with `Preview JSON`.
 
+## Inspect an escaped GraphQL request
+
+1. Open a JSON log in VS Code and click **Preview JSON**.
+2. Find the string field containing the escaped request body, such as `request.body`.
+3. Click **Parse JSON value** on that node, then inspect `query` and expand `variables` in the graph.
+
+Try it with the [sample GraphQL request](https://github.com/haknkayaa/JSONVisualizerForVSCode/blob/main/test/graphql-request.json). Parsing happens inside the preview and leaves the source file unchanged.
+
 ## Screenshots
 
 Basic object visualization:
